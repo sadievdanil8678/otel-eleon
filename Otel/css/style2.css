@@ -1,0 +1,177 @@
+body {
+	margin: 0;
+	background: linear-gradient(#696969, #000, #696969);
+	background-size: 100%;
+}
+
+header {
+	background-color: black;
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header img {
+	margin: 0 2vh;
+	max-height: 5vh;
+}
+
+nav {
+	font-family: 'Libre Franklin', sans-serif;
+	font-size: 2.2vh;
+	letter-spacing: 0.15em;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	position: relative;
+	margin: 0 2vh;
+	cursor: pointer;
+}
+
+nav a:hover:after {
+	content: "";
+	width: 100%;
+	display: block;
+	position: absolute;
+	left: 0;
+	bottom: -3px;
+	height: 2px;
+	background-color: #ffb200;
+	transition: width 0.5s;
+}
+
+label {
+	padding-left: 10px;
+}
+
+H2 {
+	font-family: 'Cormorant Unicase', serif;
+
+}
+
+main {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+}
+
+FORM {
+	width: 100%;
+	padding: 2em 6em 2em;
+	position: relative;
+	border-radius: 35px;
+	border: 1px solid #E4E0D2;
+	box-shadow: 0px 7px 16px -3px rgba(0, 0, 0, 0.5);
+	background: #E4E0D2;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+	margin-top: 150px;
+	margin-bottom: 150px;
+}
+
+FORM:before {
+	content: '';
+	position: absolute;
+	top: -2px;
+	left: 0;
+	height: 2px;
+	width: 100%;
+}
+
+@media screen and (min-width: 600px) {
+	FORM h3 {
+		text-align: center;
+	}
+
+	FORM {
+		width: 50vw;
+		max-width: 15em;
+	}
+}
+
+SPAN input {
+	width: 350px;
+	/* Определим размер*/
+	margin-top: 10px;
+}
+
+SPAN select {
+	width: 375px;
+	/* Определим размер*/
+	margin-top: 10px;
+}
+
+input,
+select {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	/* Ориентация по центру*/
+	border-radius: 55px;
+	background: #FFFFFF;
+	padding: 0.5em 1em;
+	border: 0;
+
+}
+
+footer {
+	background-color: black;
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+}
+
+footer p {
+	font-size: 2vh;
+	color: white;
+	text-decoration: none;
+	vertical-align: top;
+	position: relative;
+	margin: 0 12px;
+}
+
+/* Стили для текстового поля описания */
+textarea {
+	width: 350px;
+	/* Ширина совпадает с input полями */
+	margin-top: 10px;
+	/* Отступ сверху как у input */
+	border-radius: 55px;
+	/* Скругление углов как у input */
+	background: #FFFFFF;
+	/* Белый фон */
+	padding: 0.5em 1em;
+	/* Отступы внутри поля */
+	border: 0;
+	/* Убираем стандартную границу */
+	resize: vertical;
+	/* Разрешаем изменение размера только по вертикали */
+	font-family: 'Libre Franklin', sans-serif;
+	/* Тот же шрифт, что и в навигации */
+	font-size: 1rem;
+	/* Стандартный размер текста */
+	line-height: 1.6;
+	/* Комфортная высота строки */
+}
+
+/* Дополнительные стили для фокуса */
+textarea:focus {
+	outline: none;
+	/* Убираем стандартную подсветку */
+	box-shadow: 0 0 0 2px rgba(255, 178, 0, 0.5);
+	/* Добавляем свою подсветку цветом бренда */
+}

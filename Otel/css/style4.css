@@ -1,0 +1,234 @@
+/*Body*/
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Unicase&family=Roboto:wght@300&display=swap');
+
+body {
+	margin: 0;
+	background: linear-gradient(#696969, #000, #696969);
+	font-family: 'Roboto Flex', sans-serif;
+	font-weight: 400;
+	width: 100%;
+}
+
+header {
+	background-color: black;
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header img {
+	margin: 0 2vh;
+	max-height: 5vh;
+}
+
+/* Стили для блока поиска */
+.search-container {
+	margin: 20px 0;
+	padding: 15px;
+	text-align: center;
+}
+
+.search-form {
+	display: flex;
+	max-width: 500px;
+	margin: 0 auto;
+	gap: 10px;
+}
+
+.search-input {
+	flex: 1;
+	padding: 12px 15px;
+	border: 2px solid #555;
+	border-radius: 4px;
+	background-color: #444;
+	color: white;
+	font-family: 'Roboto Flex', sans-serif;
+	font-size: 16px;
+}
+
+.search-input::placeholder {
+	color: #aaa;
+}
+
+.search-input:focus {
+	outline: none;
+	border-color: #ffb200;
+}
+
+.search-btn {
+	padding: 12px 25px;
+	background-color: #333;
+	color: white;
+	border: 2px solid #ffb200;
+	border-radius: 4px;
+	cursor: pointer;
+	font-family: 'Roboto Flex', sans-serif;
+	font-weight: 500;
+	transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+	background-color: #ffb200;
+	color: black;
+	transform: translateY(-2px);
+}
+
+nav {
+	font-family: 'Libre Franklin', sans-serif;
+	font-size: 2.2vh;
+	letter-spacing: 0.15em;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	position: relative;
+	margin: 0 2vh;
+	cursor: pointer;
+}
+
+nav a:hover:after {
+	content: "";
+	width: 100%;
+	display: block;
+	position: absolute;
+	left: 0;
+	bottom: -3px;
+	height: 2px;
+	background-color: #ffb200;
+	transition: width 0.5s;
+}
+
+p {
+	color: white;
+}
+
+table a {
+	color: black;
+	/* Цвет обычной ссылки */
+	position: relative;
+	cursor: pointer;
+	text-decoration: none;
+	/* Убираем подчеркивание */
+
+}
+
+table a:hover:after {
+	content: "";
+	width: 100%;
+	display: block;
+	position: absolute;
+	left: 0;
+	bottom: -3px;
+	height: 2px;
+	background-color: #ffb200;
+	transition: width 0.5s;
+}
+
+H1 {
+	display: flex;
+	justify-content: center;
+	font-family: 'Cormorant Unicase', serif;
+	font-size: 2em;
+	color: white;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 20px 0;
+	font-family: 'Arial', sans-serif;
+}
+
+table tr {
+	border-bottom: none;
+	/* убираем границу */
+	display: table-row;
+	/* возвращаем стандартное отображение строк таблицы */
+	justify-content: unset;
+	/* отменяем flex-выравнивание */
+}
+
+table th {
+	background-color: #333;
+	color: white;
+	padding: 12px;
+	text-align: left;
+	font-weight: bold;
+}
+
+
+table td {
+	padding-top: 5px;
+	padding: 20px;
+	border-bottom: 1px solid #ddd;
+}
+
+
+
+@media (max-width: 1920px) {
+	table thead {
+		position: static;
+		visibility: visible;
+
+	}
+
+
+}
+
+/*________footer________*/
+footer {
+	background-color: black;
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+}
+
+footer nav a {
+	color: white;
+	text-decoration: none;
+	vertical-align: top;
+	position: relative;
+	margin: 0 12px;
+}
+
+.tb {
+	background-color: #f0f0f0;
+	padding: 10px;
+	border: 1px solid #ccc;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+}
+
+.add-client-button {
+	display: block;
+	padding: 12px 24px;
+	background: #333;
+	color: white;
+	text-decoration: none;
+	border-radius: 6px;
+	font-weight: bold;
+	text-align: center;
+	margin: 20px auto;
+	/* auto по горизонтали, 20px по вертикали */
+	transition: all 0.3s ease;
+	border: 2px solid #555;
+	width: fit-content;
+	/* ширина по содержимому */
+	max-width: 100%;
+	/* защита от выхода за границы */
+}
+
+
+.add-client-button:hover {
+	background: #555;
+	border-color: #ffb200;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}

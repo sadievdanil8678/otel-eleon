@@ -1,0 +1,318 @@
+/*Body*/
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Unicase&family=Roboto:wght@300&display=swap');
+
+body {
+	margin: 0;
+	background: linear-gradient(#696969, #000, #696969);
+	font-family: 'Roboto Flex', sans-serif;
+	font-weight: 400;
+	width: 100%;
+}
+
+header {
+	background-color: black;
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header img {
+	margin: 0 2vh;
+	max-height: 5vh;
+}
+
+nav {
+	font-family: 'Libre Franklin', sans-serif;
+	font-size: 2.2vh;
+	letter-spacing: 0.15em;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	position: relative;
+	margin: 0 2vh;
+	cursor: pointer;
+}
+
+nav a:hover:after {
+	content: "";
+	width: 100%;
+	display: block;
+	position: absolute;
+	left: 0;
+	bottom: -3px;
+	height: 2px;
+	background-color: #ffb200;
+	transition: width 0.5s;
+}
+
+p {
+	color: white;
+}
+
+table a {
+	color: black;
+	/* Цвет обычной ссылки */
+	position: relative;
+	cursor: pointer;
+	text-decoration: none;
+	/* Убираем подчеркивание */
+
+}
+
+table a:hover:after {
+	content: "";
+	width: 100%;
+	display: block;
+	position: absolute;
+	left: 0;
+	bottom: -3px;
+	height: 2px;
+	background-color: #ffb200;
+	transition: width 0.5s;
+}
+
+H1 {
+	display: flex;
+	justify-content: center;
+	font-family: 'Cormorant Unicase', serif;
+	font-size: 2em;
+	color: white;
+}
+
+table {
+	width: 100%;
+}
+
+table tr {
+	border-bottom: 1px solid;
+	display: flex;
+	justify-content: center;
+}
+
+table th,
+table td {
+	padding: 10px 20px;
+	background: white;
+	font-family: 'Roboto Flex', sans-serif;
+	font-weight: 400;
+}
+
+table td SPAN {
+	background: #f9e4b2;
+	color: dimgrey;
+	display: none;
+	font-size: 13px;
+	font-weight: bold;
+	padding: 5px;
+	position: absolute;
+	text-transFORM: uppercase;
+	top: 0;
+	left: 0;
+}
+
+@media(max-width: 1920px) {
+	table thead {
+		position: absolute;
+		visibility: hidden;
+	}
+
+	table tr {
+		border-bottom: 0;
+		flex-direction: row;
+		flex-wrap: wrap;
+		margin-bottom: 40px;
+		display: flex;
+		justify-content: center;
+
+	}
+
+	table td {
+		border: 1px solid;
+		margin: 0 -1px -1px 0;
+		padding-top: 35px;
+		position: relative;
+		width: 50%;
+	}
+
+	table td SPAN {
+		display: block;
+	}
+}
+
+
+/*________footer________*/
+footer {
+	background-color: black;
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+}
+
+footer nav a {
+	color: white;
+	text-decoration: none;
+	vertical-align: top;
+	position: relative;
+	margin: 0 12px;
+}
+
+.tb {
+	background-color: #f0f0f0;
+	padding: 10px;
+	border: 1px solid #ccc;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+}
+
+.search-container {
+	margin: 20px 0;
+	padding: 15px;
+	text-align: center;
+}
+
+.search-form {
+	display: flex;
+	max-width: 500px;
+	margin: 0 auto;
+	gap: 10px;
+}
+
+.search-input {
+	flex: 1;
+	padding: 12px 15px;
+	border: 2px solid #555;
+	border-radius: 4px;
+	background-color: #444;
+	color: white;
+	font-family: 'Roboto Flex', sans-serif;
+	font-size: 16px;
+}
+
+.search-input::placeholder {
+	color: #aaa;
+}
+
+.search-input:focus {
+	outline: none;
+	border-color: #ffb200;
+}
+
+.search-btn {
+	padding: 12px 25px;
+	background-color: #333;
+	color: white;
+	border: 2px solid #ffb200;
+	border-radius: 4px;
+	cursor: pointer;
+	font-family: 'Roboto Flex', sans-serif;
+	font-weight: 500;
+	transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+	background-color: #ffb200;
+	color: black;
+	transform: translateY(-2px);
+}
+
+.add-client-button {
+	display: block;
+	padding: 12px 24px;
+	background: #333;
+	color: white;
+	text-decoration: none;
+	border-radius: 6px;
+	font-weight: bold;
+	text-align: center;
+	margin: 20px auto;
+	/* auto по горизонтали, 20px по вертикали */
+	transition: all 0.3s ease;
+	border: 2px solid #555;
+	width: fit-content;
+	/* ширина по содержимому */
+	max-width: 100%;
+	/* защита от выхода за границы */
+}
+
+
+.add-client-button:hover {
+	background: #555;
+	border-color: #ffb200;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Контейнер для формы (можно обернуть форму в div с классом search-form) */
+.search-form {
+	margin-bottom: 20px;
+	margin-top: 10px;
+	background-color: #f5f5f5;
+	padding: 15px;
+	border-radius: 5px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Метка (label) для поля даты */
+.search-form label {
+	display: inline-block;
+	margin-right: 10px;
+	font-weight: bold;
+	color: #333;
+	font-size: 14px;
+}
+
+/* Стили для input[type="date"] */
+.search-form input[type="date"] {
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 14px;
+	width: 200px;
+	/* Ширина поля ввода */
+	box-sizing: border-box;
+	background-color: white;
+}
+
+/* Стилизация при фокусе */
+.search-form input[type="date"]:focus {
+	outline: none;
+	border-color: #007bff;
+	box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Кнопка "Найти" */
+.search-form button {
+	padding: 8px 16px;
+	margin-left: 10px;
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+	transition: background-color 0.3s ease;
+}
+
+/* Эффект наведения на кнопку */
+.search-form button:hover {
+	background-color: #0056b3;
+}
+
+/* Удаление стандартных стрелок/календаря (для некоторых браузеров) */
+.search-form input[type="date"]::-webkit-inner-spin-button,
+.search-form input[type="date"]::-webkit-calendar-picker-indicator {
+	display: none;
+}
+
+.search-form input[type="date"] {
+	-moz-appearance: none;
+	/* Для Firefox */
+}

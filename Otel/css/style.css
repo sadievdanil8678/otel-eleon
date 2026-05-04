@@ -1,0 +1,109 @@
+/*Body*/
+body {
+	margin: 0;
+	background-size: cover;
+	height: 100vh;
+	background: url("../pic/fon.png") center no-repeat;
+	background-size: cover;
+}
+
+/*______________Main____________*/
+
+h1 {
+	color: #dfdfdf;
+	text-align: center;
+	margin: 0;
+	margin-bottom: 70px;
+}
+
+main {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+	height: 90vh;
+}
+
+FORM {
+	width: 100%;
+	padding: 2em;
+	position: relative;
+	border-radius: 35px;
+	border: 1px solid #000;
+	background: #000;
+	display: flex;
+	justify-content: center;
+	align-content: space-between;
+	align-items: center;
+	flex-direction: column;
+}
+
+FORM IMG {
+	width: 200px;
+	margin-bottom: 2vh;
+}
+
+FORM:before {
+	content: '';
+	position: absolute;
+	top: -2px;
+	left: 0;
+	height: 2px;
+	width: 100%;
+}
+
+@media screen and (min-width: 600px) {
+	FORM {
+		width: 400px;
+		height: 350px;
+	}
+}
+
+SPAN input {
+	width: 300px;
+	/* Определим размер*/
+}
+
+input {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	/* Ориентация по центру*/
+	border-radius: 55px;
+	background: #FFFFFF;
+	padding: 0.5em 1em;
+	border: 0;
+	font-size: 15px;
+	margin: auto;
+}
+
+div input {
+	text-align: center;
+	width: 150px;
+	height: 40px;
+}
+
+div {
+	width: 150px;
+	margin-top: 15px;
+	border-radius: 55px;
+}
+
+.btn {
+	text-transFORM: uppercase;
+	text-decoration: none;
+	padding: 15px 40px;
+	display: inline-block;
+	transition: all .20s;
+	position: absolute;
+	font-size: 20px;
+
+}
+
+.btn:hover {
+	transFORM: translateY(-3px);
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+	background: #dfdfdf;
+}
